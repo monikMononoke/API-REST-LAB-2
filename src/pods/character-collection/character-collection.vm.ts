@@ -1,4 +1,4 @@
-export interface CharacterEntityVm {
+export interface Character {
   id: string;
   name: string;
   status: string;

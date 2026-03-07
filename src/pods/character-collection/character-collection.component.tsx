@@ -1,10 +1,10 @@
 import * as React from 'react';
-import { CharacterEntityVm } from './character-collection.vm';
+import * as vm from './character-collection.vm';
 import { CharacterCard } from './components/character-card.component';
 import * as classes from './character-collection.styles';
 
 interface Props {
-  characters: CharacterEntityVm[];
+  characters: vm.Character[];
 }
 
 export const CharacterCollectionComponent: React.FunctionComponent<Props> = (

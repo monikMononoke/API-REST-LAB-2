@@ -3,7 +3,7 @@ import * as viewModel from './character-collection.vm';
 
 export const mapCharacterFromApiToVm = (
   char: apiModel.Character
-): viewModel.CharacterEntityVm => ({
+): viewModel.Character => ({
   id: String(char.id),
   name: char.name,
   status: char.status,
