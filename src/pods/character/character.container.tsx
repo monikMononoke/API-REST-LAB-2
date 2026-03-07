@@ -21,11 +21,8 @@ export const CharacterContainer: React.FunctionComponent = (props) => {
       .then((result) => setCharacter(mapCharacterFromApiToVm(result)));
   };
 
-  const handleUpdate = (character: Character) => () => {
-    const sentence = prompt(`Enter the best sentence of  ${character.name}`);
-    if (sentence) {
-      updateCharacter({ ...character, bestSentence: sentence });
-    }
+  const handleUpdate = (character: Character) => {
+    updateCharacter(character);
   };
 
   const updateCharacter = async (character: Character) => {

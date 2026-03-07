@@ -5,7 +5,7 @@ import { CardComponent } from './components/card.component';
 
 interface Props {
   character: Character;
-  handleUpdate: (character: Character) => () => void;
+  handleUpdate: (character: Character) => void;
 }
 
 export const CharacterComponent: React.FunctionComponent<Props> = (props) => {
